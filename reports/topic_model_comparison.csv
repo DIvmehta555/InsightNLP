@@ -1,0 +1,3 @@
+Method,N_Topics,UMass_Coherence,NPMI_Coherence
+NMF (TF-IDF),8,-2.2431,0.2304
+LDA (Count),8,-2.1982,0.1157

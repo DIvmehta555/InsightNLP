@@ -1,0 +1,188 @@
+{
+  "Negative": [
+    [
+      "two stars",
+      7.724
+    ],
+    [
+      "not good",
+      4.9411
+    ],
+    [
+      "worst",
+      4.878
+    ],
+    [
+      "yuck",
+      4.8576
+    ],
+    [
+      "not recommend",
+      4.7698
+    ],
+    [
+      "not",
+      4.7265
+    ],
+    [
+      "terrible",
+      4.3294
+    ],
+    [
+      "no thanks",
+      4.1523
+    ],
+    [
+      "disappointing",
+      3.9816
+    ],
+    [
+      "awful",
+      3.9513
+    ],
+    [
+      "save your",
+      3.6557
+    ],
+    [
+      "horrible",
+      3.6487
+    ],
+    [
+      "not worth",
+      3.5739
+    ],
+    [
+      "disappointed",
+      3.4809
+    ],
+    [
+      "never purchase",
+      3.421
+    ]
+  ],
+  "Neutral": [
+    [
+      "three stars",
+      9.2513
+    ],
+    [
+      "but",
+      4.4386
+    ],
+    [
+      "ok",
+      4.4348
+    ],
+    [
+      "okay",
+      4.4094
+    ],
+    [
+      "average",
+      4.1871
+    ],
+    [
+      "so so",
+      3.754
+    ],
+    [
+      "feelings",
+      3.3732
+    ],
+    [
+      "however",
+      3.3682
+    ],
+    [
+      "not great",
+      3.2798
+    ],
+    [
+      "be wonderful",
+      3.1099
+    ],
+    [
+      "in pinch",
+      3.0531
+    ],
+    [
+      "coca cola",
+      3.0468
+    ],
+    [
+      "life the",
+      2.9515
+    ],
+    [
+      "value but",
+      2.9343
+    ],
+    [
+      "great concept",
+      2.9112
+    ]
+  ],
+  "Positive": [
+    [
+      "great",
+      7.6084
+    ],
+    [
+      "best",
+      5.8213
+    ],
+    [
+      "excellent",
+      5.4075
+    ],
+    [
+      "delicious",
+      5.2439
+    ],
+    [
+      "four stars",
+      4.2911
+    ],
+    [
+      "not disappointed",
+      4.1562
+    ],
+    [
+      "be disappointed",
+      4.1029
+    ],
+    [
+      "yum",
+      3.9835
+    ],
+    [
+      "wonderful",
+      3.9552
+    ],
+    [
+      "yummy",
+      3.9315
+    ],
+    [
+      "awesome",
+      3.8927
+    ],
+    [
+      "perfect",
+      3.8574
+    ],
+    [
+      "not too",
+      3.6922
+    ],
+    [
+      "good",
+      3.6217
+    ],
+    [
+      "love this",
+      3.5714
+    ]
+  ]
+}

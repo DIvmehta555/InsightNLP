@@ -1,0 +1,9 @@
+topic_id,label,keywords,top_keywords_str,doc_count,doc_share_pct
+0,Packaging & Damage,"['not', 'oil', 'box', 'coconut', 'no', 'first', 'received', 'package', 'didn', 'packaging']","not, oil, box, coconut, no, first, received, package",5744,11.49
+1,Packaging & Damage (2),"['can', 're', 'price', 'store', 'it', 'little', 'you', 'easy', 'bag', 'not']","can, re, price, store, it, little, you, easy",9924,19.85
+2,Pet Food & Treats,"['food', 'dog', 'dogs', 'cat', 'treats', 'loves', 'eat', 'cats', 'not', 'treat']","food, dog, dogs, cat, treats, loves, eat, cats",5431,10.86
+3,Snacks & Taste,"['best', 'chocolate', 've', 'ever', 'taste', 'not', 'highly', 'recommend', 'chips', 'flavor']","best, chocolate, ve, ever, taste, not, highly, recommend",4424,8.85
+4,Coffee & Beverages,"['coffee', 'flavor', 'cup', 'not', 'taste', 'strong', 'drink', 'milk', 'cups', 'vanilla']","coffee, flavor, cup, not, taste, strong, drink, milk",5607,11.21
+5,Snacks & Taste (2),"['not', 'taste', 'it', 'flavor', 'water', 'sugar', 'can', 'don', 'sauce', 'no']","not, taste, it, flavor, water, sugar, can, don",7395,14.79
+6,"Topic 7: Tea, Price, Green","['tea', 'price', 'green', 'best', 'now', 'years', 'can', 'bags', 'shipping', 'teas']","tea, price, green, best, now, years, can, bags",5232,10.46
+7,Snacks & Taste (3),"['free', 'snack', 'rice', 'taste', 'not', 'gluten', 'healthy', 'butter', 'cereal', 'bars']","free, snack, rice, taste, not, gluten, healthy, butter",6242,12.48

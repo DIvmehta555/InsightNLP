@@ -1,0 +1,7 @@
+{
+  "aspect_precision": 0.8824,
+  "aspect_recall": 1.0,
+  "aspect_f1": 0.9375,
+  "aspect_sentiment_accuracy": 0.9333,
+  "n_examples": 8
+}

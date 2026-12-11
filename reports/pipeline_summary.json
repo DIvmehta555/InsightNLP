@@ -1,0 +1,79 @@
+{
+  "raw_rows": 568454,
+  "deduplicated_rows": 394662,
+  "best_sentiment_model": "Linear SVM",
+  "overview": {
+    "total_reviews": 394662,
+    "unique_products": 67694,
+    "mean_score": 4.179,
+    "median_review_words": 57.0,
+    "breakdown": {
+      "Positive": {
+        "count": 307584,
+        "pct": 77.94,
+        "ci_95_low": 77.81,
+        "ci_95_high": 78.07
+      },
+      "Neutral": {
+        "count": 29813,
+        "pct": 7.55,
+        "ci_95_low": 7.47,
+        "ci_95_high": 7.64
+      },
+      "Negative": {
+        "count": 57265,
+        "pct": 14.51,
+        "ci_95_low": 14.4,
+        "ci_95_high": 14.62
+      }
+    }
+  },
+  "stat_tests": {
+    "length_vs_sentiment": {
+      "test": "Mann-Whitney U (Negative vs Positive Review Length)",
+      "neg_median_words": 63.0,
+      "pos_median_words": 54.0,
+      "neg_mean_words": 85.4,
+      "pos_mean_words": 77.2,
+      "u_statistic": 9702284093.0,
+      "p_value": 0.0,
+      "significant_at_0_05": true
+    },
+    "length_score_corr": {
+      "test": "Spearman Rank Correlation (Review Length vs Star Rating)",
+      "spearman_rho": -0.1192,
+      "p_value": 0.0,
+      "note": "Observational correlation; does not imply causation."
+    },
+    "aspect_sentiment_chi2": {
+      "test": "Chi-Square Independence (Aspect Category vs Sentiment)",
+      "chi2_statistic": 1025.69,
+      "dof": 10,
+      "p_value": 5.458430986355564e-214,
+      "significant_at_0_05": true
+    }
+  },
+  "aspect_eval": {
+    "aspect_precision": 0.8824,
+    "aspect_recall": 1.0,
+    "aspect_f1": 0.9375,
+    "aspect_sentiment_accuracy": 0.9333,
+    "n_examples": 8
+  },
+  "grounded": {
+    "insights": [
+      "Analyzed 394,662 reviews across 67,694 products: 77.94% Positive (95% CI: 77.81%\u201378.07%), 14.51% Negative (95% CI: 14.4%\u201314.62%), and 7.55% Neutral.",
+      "'Product Quality & Taste' is the #1 driver of negative aspect mentions (4,178 negative mentions, 25.1% of all negative aspect feedback; 12.99% negative rate within mentions).",
+      "'Customer Service' has the highest dissatisfaction rate at 24.74% negative across 3,901 mentions.",
+      "Core strength: 'Delivery & Shipping' achieves 80.17% positive sentiment across 7,349 mentions.",
+      "Topic modeling identifies 'Snacks & Taste' as the largest complaint cluster (3,188 negative reviews, 19.77% negative).",
+      "Trend anomaly detected: 1 month(s) showed elevated negative feedback (peak: 2006-02 at 22.45% negative, z = 2.98).",
+      "Review behavior: Negative reviews have a median length of 63.0 words vs 54.0 words for positive reviews (Mann-Whitney U, p = 0.00e+00, statistically significant)."
+    ],
+    "recommendations": [
+      "[Product Quality & Taste \u2014 25.1% of negative aspect mentions] Conduct batch-level quality assurance checks on top-complained SKUs, tighten freshness/expiration controls, and review supplier consistency.",
+      "[Packaging & Condition \u2014 25.0% of negative aspect mentions] Upgrade protective inner packaging, tamper seals, and crush-resistant boxing for fragile or liquid items to cut transit damage.",
+      "[Usability & Performance \u2014 20.1% of negative aspect mentions] Improve usage/preparation instructions on product listings and packaging to reduce customer friction and misuse complaints."
+    ]
+  }
+}

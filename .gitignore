@@ -1,0 +1,34 @@
+# Python & Virtual Environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Large Raw & Full Processed Datasets
+data/raw/*
+!data/raw/.gitkeep
+data/processed/cleaned_reviews.csv
+data/processed/dashboard_sample.csv
+data/processed/aspect_mentions_sample.csv
+*.sqlite
+*.db
+
+# Large Model Binaries (keep lightweight best_sentiment_model.joblib for live dashboard demo)
+models/*.pkl
+models/*.bin
+models/*.safetensors
+models/*.joblib
+!models/best_sentiment_model.joblib
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,9 @@
+topic_id,label,keywords,top_keywords_str,doc_count,doc_share_pct
+0,Snacks & Taste,"['not', 'taste', 'flavor', 'it', 'can', 'water', 'sweet', 'little', 'sugar', 'don']","not, taste, flavor, it, can, water, sweet, little",16130,32.26
+1,Coffee & Beverages,"['tea', 'green', 'green tea', 'teas', 'tea tea', 'drink', 'flavor', 'iced', 'cup', 'bags']","tea, green, green tea, teas, tea tea, drink, flavor, iced",3859,7.72
+2,Coffee & Beverages (2),"['coffee', 'cup', 'cup coffee', 'cups', 'roast', 'strong', 'flavor', 'bold', 'coffee coffee', 'keurig']","coffee, cup, cup coffee, cups, roast, strong, flavor, bold",4618,9.24
+3,Pet Food & Treats,"['dog', 'dogs', 'treats', 'loves', 'treat', 'dog food', 'dog loves', 'food', 'chew', 'teeth']","dog, dogs, treats, loves, treat, dog food, dog loves, food",3126,6.25
+4,Snacks & Taste (2),"['chocolate', 'dark', 'dark chocolate', 'bar', 'bars', 'cookies', 'milk', 'peanut', 'butter', 'peanut butter']","chocolate, dark, dark chocolate, bar, bars, cookies, milk, peanut",3359,6.72
+5,"Topic 6: Free, Gluten, Gluten Free","['free', 'gluten', 'gluten free', 'bread', 'mix', 'cookies', 'flour', 'pasta', 'sugar', 'sugar free']","free, gluten, gluten free, bread, mix, cookies, flour, pasta",2503,5.01
+6,Pricing & Value,"['price', 'best', 'store', 'ever', 'can', 'grocery', 'local', 've', 'shipping', 'stores']","price, best, store, ever, can, grocery, local, ve",13122,26.24
+7,Pet Food & Treats (2),"['food', 'cat', 'cats', 'cat food', 'eat', 'dry', 'dog food', 'foods', 'baby', 'canned']","food, cat, cats, cat food, eat, dry, dog food, foods",3282,6.56
